@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --page-bg:
+      radial-gradient(circle at top left, rgba(255, 174, 120, 0.2), transparent 30%),
+      radial-gradient(circle at top right, rgba(255, 102, 146, 0.15), transparent 28%),
+      radial-gradient(circle at bottom left, rgba(90, 200, 250, 0.14), transparent 30%),
+      linear-gradient(180deg, #fff9f1 0%, #fff4ef 42%, #fffdf8 100%);
+    --page-text: #3a241f;
+  }
+
+  .dark {
+    --page-bg:
+      radial-gradient(circle at top left, rgba(255, 144, 77, 0.14), transparent 24%),
+      radial-gradient(circle at top right, rgba(221, 82, 146, 0.16), transparent 24%),
+      radial-gradient(circle at bottom right, rgba(58, 183, 255, 0.12), transparent 26%),
+      linear-gradient(180deg, #1a1318 0%, #23161f 45%, #120f17 100%);
+    --page-text: #fdf2eb;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--page-bg);
+    color: var(--page-text);
+    @apply font-sans antialiased transition-colors duration-300;
+  }
+}

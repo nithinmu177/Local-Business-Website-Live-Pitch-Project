@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "category": "Coffee",
+    "name": "Caramel Macchiato",
+    "price": 185,
+    "description": "Freshly steamed milk with vanilla syrup, espresso, and caramel drizzle.",
+    "image": "https://images.unsplash.com/photo-1485808191679-5f86510681a2?q=80&w=600&auto=format&fit=crop",
+    "popular": true,
+    "tags": ["Hot", "Sweet"]
+  },
+  {
+    "id": 2,
+    "category": "Coffee",
+    "name": "Iced Americano",
+    "price": 145,
+    "description": "Double espresso poured over chilled water and ice for a clean, bold finish.",
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=600&auto=format&fit=crop",
+    "popular": false,
+    "tags": ["Cold", "Strong"]
+  },
+  {
+    "id": 3,
+    "category": "Coffee",
+    "name": "Mocha Frappuccino",
+    "price": 215,
+    "description": "Coffee, mocha sauce, chocolate chips, milk, and ice blended smooth.",
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=600&auto=format&fit=crop",
+    "popular": false,
+    "tags": ["Cold", "Sweet"]
+  },
+  {
+    "id": 4,
+    "category": "Meals",
+    "name": "Avocado Toast",
+    "price": 295,
+    "description": "Smashed avocado on sourdough with cherry tomatoes, lemon, and microgreens.",
+    "image": "https://images.unsplash.com/photo-1603048297172-c92544798d5e?q=80&w=600&auto=format&fit=crop",
+    "popular": true,
+    "tags": ["Vegan", "Breakfast"]
+  },
+  {
+    "id": 5,
+    "category": "Meals",
+    "name": "Grilled Cheese & Tomato Soup",
+    "price": 335,
+    "description": "Melted cheese on toasted sourdough with roasted tomato basil soup.",
+    "image": "https://images.unsplash.com/photo-1528736235302-52922df5c122?q=80&w=600&auto=format&fit=crop",
+    "popular": true,
+    "tags": ["Lunch", "Comfort"]
+  },
+  {
+    "id": 6,
+    "category": "Snacks",
+    "name": "Butter Croissant",
+    "price": 135,
+    "description": "Flaky, buttery pastry baked fresh every morning.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f40ce88cb?q=80&w=600&auto=format&fit=crop",
+    "popular": false,
+    "tags": ["Pastry", "Breakfast"]
+  },
+  {
+    "id": 7,
+    "category": "Snacks",
+    "name": "Blueberry Muffin",
+    "price": 155,
+    "description": "Soft muffin packed with blueberries and a golden streusel top.",
+    "image": "https://images.unsplash.com/photo-1557925923-33b2512ea2aa?q=80&w=600&auto=format&fit=crop",
+    "popular": false,
+    "tags": ["Sweet", "Bakery"]
+  },
+  {
+    "id": 8,
+    "category": "Coolers",
+    "name": "Mango Passion Cooler",
+    "price": 195,
+    "description": "Mango, passion fruit, lime, and soda over crushed ice.",
+    "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?q=80&w=600&auto=format&fit=crop",
+    "popular": true,
+    "tags": ["Cold", "Fruity"]
+  },
+  {
+    "id": 9,
+    "category": "Desserts",
+    "name": "Belgian Chocolate Brownie",
+    "price": 175,
+    "description": "Dense chocolate brownie served warm with a glossy ganache top.",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=600&auto=format&fit=crop",
+    "popular": true,
+    "tags": ["Chocolate", "Warm"]
+  }
+]
